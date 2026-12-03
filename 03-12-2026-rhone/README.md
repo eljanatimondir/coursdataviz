@@ -71,7 +71,9 @@ Une cellule plus claire correspond à un effectif plus élevé. La cellule la pl
 | Nov. | 150 |
 | Déc. | 144 |
 
-Le mois le plus représenté est Sept. (201 accidents), contre 125 en Août, le minimum observé. Il s'agit d'une comparaison de volumes mensuels ; les différences de durée des mois, de trafic et de météo ne sont pas contrôlées.
+**Interprétation :** le graphique montre que le nombre d'accidents corporels varie au cours de l'année 2023 dans le Rhône. Les effectifs augmentent de février (145 accidents) à avril (176), puis atteignent 192 en juin. Une baisse nette apparaît pendant l'été, avec 128 accidents en juillet et 125 en août. Septembre enregistre le maximum annuel, avec 201 accidents, soit 76 accidents de plus qu'en août (+60,8 %). Les effectifs diminuent ensuite progressivement jusqu'en décembre (144 accidents). Ces variations pourraient notamment être liées aux déplacements et aux périodes de vacances, mais les données ne permettent pas d'en établir les causes. Il s'agit d'effectifs mensuels, et non de taux de risque rapportés au trafic ou au nombre de jours.
+
+**Justification du choix graphique :** le diagramme en barres verticales facilite la comparaison des douze mois dans l'ordre chronologique. L'axe des ordonnées commence à zéro, les valeurs sont indiquées au-dessus des barres, les mois sont abrégés et une couleur uniforme évite de créer des distinctions artificielles.
 
 ### Visualisation 3 — Comparaison selon la luminosité
 
