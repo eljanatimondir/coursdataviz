@@ -1,0 +1,34 @@
+name: Analyse BAAC Rhône 2023
+on:
+  push:
+    branches: [main]
+    paths:
+      - '03-12-2026-rhone/analyse.py'
+      - '03-12-2026-rhone/base.md'
+      - '.github/workflows/baac-rhone-2023.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install pandas matplotlib requests folium
+      - run: python 03-12-2026-rhone/analyse.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: analyse-rhone-2023
+          path: 03-12-2026-rhone/
+      - name: Publier les résultats dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 03-12-2026-rhone/
+          if ! git diff --cached --quiet; then
+            git commit -m "docs: résultats et visualisations BAAC Rhône 2023"
+            git push
+          fi
