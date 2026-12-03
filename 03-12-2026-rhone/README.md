@@ -30,4 +30,85 @@ Variables : `Num_Acc` (identifiant), `dep` (département), `an`, `mois`, `jour` 
 Le script contrôle les identifiants, les dates, les catégories de luminosité et les coordonnées ; il garde les accidents sans GPS dans les comparaisons non géographiques. La carte ne retient que les coordonnées numériques comprises dans une enveloppe géographique large du Rhône. Cette enveloppe est un contrôle de plausibilité, pas une validation cadastrale.
 
 
-**Calcul en cours :** les résultats et les visualisations seront ajoutés par le workflow après téléchargement et traitement du CSV officiel.
+### Résultats du nettoyage
+
+| Contrôle | Effectif |
+|---|---:|
+| Lignes nationales du CSV | 54 822 |
+| Lignes du Rhône en 2023 avant dédoublonnage | 1 921 |
+| Accidents uniques conservés | 1 921 |
+| Coordonnées GPS exploitables | 1 921 |
+| Coordonnées exclues de la carte | 0 |
+| Dates non valides | 0 |
+| Luminosité non renseignée | 0 |
+
+Le fichier officiel a été téléchargé et contrôlé par le script. Empreinte SHA-256 : `e6cb8685b7e144e56365bed7c542bd90a95c3512431b9ba0e62a01cfd4a87ac0`.
+
+### Visualisation 1 — Répartition spatiale
+
+![Carte hexagonale des accidents du Rhône](carte.png)
+
+Une cellule plus claire correspond à un effectif plus élevé. La cellule la plus chargée contient 66 accidents (centre approximatif : 45.763° N, 4.851° E). La carte permet de repérer les concentrations sans empiler les points. Le contour départemental n’a pas pu être téléchargé ; Lyon et les axes géographiques servent de repères. L'échelle logarithmique rend visibles les cellules peu peuplées. Ce sont des comptes par cellule, pas des taux de risque.
+
+[Carte interactive à télécharger et ouvrir dans un navigateur](carte_interactive.html).
+
+### Visualisation 2 — Comparaison mensuelle
+
+![Effectifs mensuels](mois.png)
+
+| Mois | Accidents |
+|---|---:|
+| Janv. | 159 |
+| Févr. | 145 |
+| Mars | 157 |
+| Avr. | 176 |
+| Mai | 164 |
+| Juin | 192 |
+| Juil. | 128 |
+| Août | 125 |
+| Sept. | 201 |
+| Oct. | 180 |
+| Nov. | 150 |
+| Déc. | 144 |
+
+Le mois le plus représenté est Sept. (201 accidents), contre 125 en Août, le minimum observé. Il s'agit d'une comparaison de volumes mensuels ; les différences de durée des mois, de trafic et de météo ne sont pas contrôlées.
+
+### Visualisation 3 — Comparaison selon la luminosité
+
+![Effectifs selon la luminosité](luminosite.png)
+
+| Luminosité | Accidents | Part |
+|---|---:|---:|
+| Plein jour | 1 220 | 63,5 % |
+| Nuit, éclairage allumé | 432 | 22,5 % |
+| Nuit sans éclairage public | 126 | 6,6 % |
+| Crépuscule ou aube | 124 | 6,5 % |
+| Nuit, éclairage éteint | 19 | 1,0 % |
+
+La modalité la plus fréquente est « Plein jour » (1 220, soit 63,5 %). Ce résultat décrit la distribution des accidents, pas la dangerosité de cette condition : il faudrait connaître les distances parcourues sous chaque condition.
+
+### Règles effectivement appliquées
+
+- **7** : libellés lisibles et graduations peu nombreuses.
+- **8** : viridis pour les valeurs ordonnées, barres de couleur uniforme et annotations numériques.
+- **9** : valeurs écrites au-dessus ou à côté des barres.
+- **10** : graphiques 2D et grilles légères, sans décor superflu.
+- **11** : catégories limitées à un département, douze mois et modalités de luminosité.
+- **12** : luminosité triée par effectif, mois en ordre naturel.
+- **13** : cellules hexagonales et regroupement interactif des marqueurs.
+- **14** : nombres entiers et pourcentages arrondis à une décimale.
+- **15** : noms de mois abrégés, non inclinés.
+- **16** : trois visuels séparés pour trois questions distinctes.
+
+### Conclusion et limites
+
+Les 1 921 accidents recensés sur le territoire étudié montrent que la distribution spatiale, temporelle et lumineuse peut être décrite par des visuels complémentaires. Le nombre d'accidents ne mesure pas directement le risque : un secteur traversé par davantage de véhicules peut avoir plus d'accidents sans être intrinsèquement plus dangereux. Les données GPS manquantes ou aberrantes sont exclues uniquement de la carte ; les accidents non déclarés ne sont pas couverts par cette analyse.
+
+### Reproduire le travail
+
+```bash
+pip install pandas matplotlib requests folium
+python 03-12-2026-rhone/analyse.py
+```
+
+[Script Python](analyse.py) · [Données nettoyées](accidents_nettoyes.csv) · [Effectifs mensuels](par_mois.csv) · [Effectifs par luminosité](par_luminosite.csv)
