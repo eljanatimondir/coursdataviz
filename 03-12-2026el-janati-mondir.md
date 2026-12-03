@@ -46,15 +46,15 @@ Le fichier officiel a été téléchargé et contrôlé par le script. Empreinte
 
 ### Visualisation 1 — Répartition spatiale
 
-![Carte hexagonale des accidents du Rhône](carte.png)
+![Carte hexagonale des accidents du Rhône](03-12-2026-rhone/carte.png)
 
 Une cellule plus claire correspond à un effectif plus élevé. La cellule la plus chargée contient 66 accidents (centre approximatif : 45.763° N, 4.851° E). La carte permet de repérer les concentrations sans empiler les points. Le contour départemental n’a pas pu être téléchargé ; Lyon et les axes géographiques servent de repères. L'échelle logarithmique rend visibles les cellules peu peuplées. Ce sont des comptes par cellule, pas des taux de risque.
 
-[Carte interactive à télécharger et ouvrir dans un navigateur](carte_interactive.html).
+[Carte interactive à télécharger et ouvrir dans un navigateur](03-12-2026-rhone/carte_interactive.html).
 
 ### Visualisation 2 — Comparaison mensuelle
 
-![Effectifs mensuels](mois.png)
+![Effectifs mensuels](03-12-2026-rhone/mois.png)
 
 | Mois | Accidents |
 |---|---:|
@@ -77,7 +77,7 @@ Une cellule plus claire correspond à un effectif plus élevé. La cellule la pl
 
 ### Visualisation 3 — Comparaison selon la luminosité
 
-![Effectifs selon la luminosité](luminosite.png)
+![Effectifs selon la luminosité](03-12-2026-rhone/luminosite.png)
 
 | Luminosité | Accidents | Part |
 |---|---:|---:|
@@ -113,4 +113,4 @@ pip install pandas matplotlib requests folium
 python 03-12-2026-rhone/analyse.py
 ```
 
-[Script Python](analyse.py) · [Données nettoyées](accidents_nettoyes.csv) · [Effectifs mensuels](par_mois.csv) · [Effectifs par luminosité](par_luminosite.csv)
+[Script Python](03-12-2026-rhone/analyse.py) · [Données nettoyées](03-12-2026-rhone/accidents_nettoyes.csv) · [Effectifs mensuels](03-12-2026-rhone/par_mois.csv) · [Effectifs par luminosité](03-12-2026-rhone/par_luminosite.csv)
