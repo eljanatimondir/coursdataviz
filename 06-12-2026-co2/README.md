@@ -42,11 +42,11 @@ Le premier graphique montre les émissions totales et le second les émissions p
 
 ### Graphique A — Émissions totales
 
-Chine occupe le premier rang des entités éligibles avec 12,30 Gt, soit 32,3 % des émissions mondiales de CO₂ indiquées par OWID pour 2023. Les États-Unis émettent 4,92 Gt et l'Inde 3,05 Gt. Cet indicateur mesure le volume émis sur un territoire : les grandes populations et les activités économiques peuvent contribuer à des volumes élevés. Il est pertinent pour identifier où une réduction absolue importante peut se produire, mais ne mesure pas l'émission moyenne d'une personne.
+La Chine occupe le premier rang des entités éligibles avec 12,30 Gt, soit 32,3 % des émissions mondiales de CO₂ indiquées par OWID pour 2023. Les États-Unis émettent 4,92 Gt et l'Inde 3,05 Gt. Cet indicateur mesure le volume émis sur un territoire : les grandes populations et les activités économiques peuvent contribuer à des volumes élevés. Il est pertinent pour identifier où une réduction absolue importante peut se produire, mais ne mesure pas l'émission moyenne d'une personne.
 
 ### Graphique B — Émissions par habitant
 
-Qatar est en tête du classement par habitant avec 32,8 t/personne. La Chine est au rang 30 et présente 8,6 t/personne, contre 14,3 pour les États-Unis et 2,1 pour l'Inde. Les États-Unis émettent ainsi davantage par habitant que la Chine, alors que leurs émissions totales sont plus faibles. Une petite population peut aussi présenter un total faible et une moyenne élevée. La normalisation modifie donc réellement la lecture des données.
+Le Qatar est en tête du classement par habitant avec 32,8 t/personne. La Chine est au rang 30 et présente 8,6 t/personne, contre 14,3 pour les États-Unis et 2,1 pour l'Inde. Les États-Unis émettent ainsi davantage par habitant que la Chine, alors que leurs émissions totales sont plus faibles. Le Qatar illustre ce contraste : premier par habitant mais seulement 42ᵉ en émissions totales dans le classement étudié. Une petite population peut donc présenter un total faible et une moyenne élevée. La normalisation modifie donc réellement la lecture des données.
 
 Les deux graphiques répondent à des questions différentes : « où les volumes sont-ils les plus élevés ? » et « quelles sont les émissions moyennes rapportées à la population ? ». Une moyenne nationale n'est pas l'empreinte personnelle de chaque habitant.
 
@@ -73,7 +73,7 @@ Les deux panneaux utilisent exactement les mêmes valeurs : Trinité-et-Tobago (
 
 ![Évolution historique des cinq grands émetteurs](04_evolution.png)
 
-La comparaison ne porte pas sur un classement rétrospectif exhaustif : elle suit les cinq entités les plus émettrices en 2023. Parmi ces entités, États-Unis est en tête en 1990, alors que Chine est en tête en 2023. Les courbes montrent l'évolution des volumes annuels plutôt qu'une photographie isolée.
+La comparaison ne porte pas sur un classement rétrospectif exhaustif : elle suit les cinq entités les plus émettrices en 2023. Parmi ces entités, les États-Unis sont en tête en 1990, alors que la Chine est en tête en 2023. Les courbes montrent l'évolution des volumes annuels plutôt qu'une photographie isolée. La Chine dépasse les États-Unis vers 2006 et atteint 12,30 Gt en 2023, contre 2,49 Gt en 1990. L'Inde connaît également une forte croissance, de 0,58 à 3,05 Gt. À l'inverse, les émissions des États-Unis, de la Russie et du Japon sont plus faibles en 2023 qu'en 1990. Ces évolutions décrivent des tendances ; elles ne permettent pas d'attribuer les variations à une politique ou à une cause précise.
 
 | Entité | 1990 (Gt) | 2023 (Gt) | Variation 1990–2023 |
 |---|---:|---:|---:|
