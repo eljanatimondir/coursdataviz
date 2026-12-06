@@ -105,7 +105,7 @@ old=hist[START].dropna().idxmax()
 old_name=fr(h.loc[h.iso_code.eq(old),"country"].iloc[0])
 report=f"""# Une même donnée, plusieurs interprétations : les émissions de CO₂
 
-**Mondir EL JANATI — BUT 3 Science des données, parcours VCOD**
+**Mondir EL JANATI — BUT 3 Science des données, parcours VCOD — Rendu du 18 décembre 2026**
 
 ## 1. Problématique
 
@@ -147,11 +147,11 @@ Le premier graphique montre les émissions totales et le second les émissions p
 
 ### Graphique A — Émissions totales
 
-{fr(a.country)} occupe le premier rang des entités éligibles avec {fmt(a.co2/1000,2)} Gt, soit {pct(100*a.co2/world)} des émissions mondiales de CO₂ indiquées par OWID pour 2023. Les États-Unis émettent {fmt(us.co2/1000,2)} Gt et l'Inde {fmt(ind.co2/1000,2)} Gt. Cet indicateur mesure le volume émis sur un territoire : les grandes populations et les activités économiques peuvent contribuer à des volumes élevés. Il est pertinent pour identifier où une réduction absolue importante peut se produire, mais ne mesure pas l'émission moyenne d'une personne.
+La {fr(a.country)} occupe le premier rang des entités éligibles avec {fmt(a.co2/1000,2)} Gt, soit {pct(100*a.co2/world)} des émissions mondiales de CO₂ indiquées par OWID pour 2023. Les États-Unis émettent {fmt(us.co2/1000,2)} Gt et l'Inde {fmt(ind.co2/1000,2)} Gt. Cet indicateur mesure le volume émis sur un territoire : les grandes populations et les activités économiques peuvent contribuer à des volumes élevés. Il est pertinent pour identifier où une réduction absolue importante peut se produire, mais ne mesure pas l'émission moyenne d'une personne.
 
 ### Graphique B — Émissions par habitant
 
-{fr(b.country)} est en tête du classement par habitant avec {fmt(b.co2_per_capita,1)} t/personne. La Chine est au rang {int(china.rang_habitant)} et présente {fmt(china.co2_per_capita,1)} t/personne, contre {fmt(us.co2_per_capita,1)} pour les États-Unis et {fmt(ind.co2_per_capita,1)} pour l'Inde. Les États-Unis émettent ainsi davantage par habitant que la Chine, alors que leurs émissions totales sont plus faibles. Une petite population peut aussi présenter un total faible et une moyenne élevée. La normalisation modifie donc réellement la lecture des données.
+Le {fr(b.country)} est en tête du classement par habitant avec {fmt(b.co2_per_capita,1)} t/personne. La Chine est au rang {int(china.rang_habitant)} et présente {fmt(china.co2_per_capita,1)} t/personne, contre {fmt(us.co2_per_capita,1)} pour les États-Unis et {fmt(ind.co2_per_capita,1)} pour l'Inde. Les États-Unis émettent ainsi davantage par habitant que la Chine, alors que leurs émissions totales sont plus faibles. Une petite population peut aussi présenter un total faible et une moyenne élevée. La normalisation modifie donc réellement la lecture des données.
 
 Les deux graphiques répondent à des questions différentes : « où les volumes sont-ils les plus élevés ? » et « quelles sont les émissions moyennes rapportées à la population ? ». Une moyenne nationale n'est pas l'empreinte personnelle de chaque habitant.
 
@@ -171,7 +171,7 @@ Les deux panneaux utilisent exactement les mêmes valeurs : {pair.nom.iloc[0]} (
 
 ![Évolution historique des cinq grands émetteurs](04_evolution.png)
 
-La comparaison ne porte pas sur un classement rétrospectif exhaustif : elle suit les cinq entités les plus émettrices en 2023. Parmi ces entités, {old_name} est en tête en 1990, alors que {fr(a.country)} est en tête en 2023. Les courbes montrent l'évolution des volumes annuels plutôt qu'une photographie isolée.
+La comparaison ne porte pas sur un classement rétrospectif exhaustif : elle suit les cinq entités les plus émettrices en 2023. Le classement change entre 1990 ({old_name} en tête) et 2023 ({fr(a.country)} en tête). Les courbes montrent l'évolution des volumes annuels plutôt qu'une photographie isolée.
 
 | Entité | 1990 (Gt) | 2023 (Gt) | Variation 1990–2023 |
 |---|---:|---:|---:|
@@ -220,10 +220,10 @@ Python, Pandas et Matplotlib. Le script télécharge le CSV officiel, filtre les
 
 ~~~bash
 pip install pandas matplotlib requests
-python 06-12-2026-co2/analyse.py
+python 18-12-2026-co2/analyse.py
 ~~~
 
 [Code Python](analyse.py) · [Données de la comparaison](comparaison_2023.csv) · [Classement complet](classement_2023.csv) · [Historique](historique_1990_2023.csv)
 """
-(OUT/"README.md").write_text(report,encoding="utf-8")
+(OUT/"18-12-2026-el-janati-mondir.md").write_text(report,encoding="utf-8")
 print("Rapport généré :",len(v),"entités éligibles,",len(s),"sélectionnées.")

@@ -32,13 +32,13 @@ Fichier téléchargé : [https://owid-public.owid.io/data/co2/owid-co2-data.csv]
 
 ## 3. Deux premières visualisations : les limites du brouillon
 
-![Deux graphiques initiaux à critiquer](06-12-2026-co2/01_brouillons.png)
+![Deux graphiques initiaux à critiquer](01_brouillons.png)
 
 Le premier graphique montre les émissions totales et le second les émissions par habitant. Les valeurs sont réelles, mais les titres sont vagues, les unités ne sont pas indiquées, les noms inclinés sont difficiles à lire, les couleurs ne portent pas de message et l'ordre alphabétique masque les classements. Un lecteur peut comparer directement des hauteurs exprimées dans des unités différentes ou croire que le plus grand émetteur total est aussi celui dont les habitants émettent le plus.
 
 ## 4. Versions améliorées et interprétation des deux graphiques
 
-![Comparaison des émissions totales et par habitant](06-12-2026-co2/02_versions_ameliorees.png)
+![Comparaison des émissions totales et par habitant](02_versions_ameliorees.png)
 
 ### Graphique A — Émissions totales
 
@@ -65,13 +65,13 @@ Les deux graphiques répondent à des questions différentes : « où les volume
 
 ## 5. Influence des échelles : une démonstration contrôlée
 
-![Comparaison des axes tronqué et à zéro](06-12-2026-co2/03_effet_echelle.png)
+![Comparaison des axes tronqué et à zéro](03_effet_echelle.png)
 
 Les deux panneaux utilisent exactement les mêmes valeurs : Trinité-et-Tobago (21,36 t/personne) et Koweït (22,09 t/personne). L'écart réel est de 3,4 %. À gauche, l'axe commence à 21,18 : la différence paraît disproportionnée parce qu'une partie des barres est masquée. À droite, la base à zéro restitue la comparaison des longueurs. Le changement d'échelle n'a modifié aucune donnée, seulement la perception. Le panneau tronqué est volontairement signalé comme un contre-exemple.
 
 ## 6. Influence de la période : de 1990 à 2023
 
-![Évolution historique des cinq grands émetteurs](06-12-2026-co2/04_evolution.png)
+![Évolution historique des cinq grands émetteurs](04_evolution.png)
 
 La comparaison ne porte pas sur un classement rétrospectif exhaustif : elle suit les cinq entités les plus émettrices en 2023. Parmi ces entités, les États-Unis sont en tête en 1990, alors que la Chine est en tête en 2023. Les courbes montrent l'évolution des volumes annuels plutôt qu'une photographie isolée. La Chine dépasse les États-Unis vers 2006 et atteint 12,30 Gt en 2023, contre 2,49 Gt en 1990. L'Inde connaît également une forte croissance, de 0,58 à 3,05 Gt. À l'inverse, les émissions des États-Unis, de la Russie et du Japon sont plus faibles en 2023 qu'en 1990. Ces évolutions décrivent des tendances ; elles ne permettent pas d'attribuer les variations à une politique ou à une cause précise.
 
@@ -122,7 +122,7 @@ Python, Pandas et Matplotlib. Le script télécharge le CSV officiel, filtre les
 
 ~~~bash
 pip install pandas matplotlib requests
-python 06-12-2026-co2/analyse.py
+python 18-12-2026-co2/analyse.py
 ~~~
 
-[Code Python](06-12-2026-co2/analyse.py) · [Données de la comparaison](06-12-2026-co2/comparaison_2023.csv) · [Classement complet](06-12-2026-co2/classement_2023.csv) · [Historique](06-12-2026-co2/historique_1990_2023.csv)
+[Code Python](analyse.py) · [Données de la comparaison](comparaison_2023.csv) · [Classement complet](classement_2023.csv) · [Historique](historique_1990_2023.csv)
